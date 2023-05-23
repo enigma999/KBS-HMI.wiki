@@ -1,1 +1,4 @@
-Welcome to the KBS-HMI wiki!
+We are using the following library's:
+SerialComm:
+JavaFX:
+scene builder:
